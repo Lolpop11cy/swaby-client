@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "name": "Meteor Client",
+  "name": "Swaby Client",
   "id": "meteor-client",
   "version": "${version}",
-  "description": "Based utility mod.",
+  "description": "Swaby Client, a fork of Meteor Client (GPL-3.0).",
   "authors": [
     "MineGame159",
     "squidoodly",
